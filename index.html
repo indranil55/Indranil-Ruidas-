@@ -1,82 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ComputeEase AI - Interactive Visual & Voice Computer Tutor</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Professional portfolio of Indranil Ruidas — customer support, operations, insurance, digital services and web projects.">
+<title>Indranil Ruidas | Professional Portfolio</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a2e;--panel2:#17223a;--text:#eef3ff;--muted:#a8b4cc;--accent:#72e0c1;--accent2:#8ca8ff;--line:rgba(255,255,255,.11);--shadow:0 18px 55px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(circle at 85% 8%,rgba(91,122,255,.16),transparent 28%),radial-gradient(circle at 8% 45%,rgba(76,220,185,.08),transparent 25%),var(--bg);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(11,16,32,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:850;letter-spacing:.2px;font-size:18px}.brand span{color:var(--accent)}.navlinks{display:flex;gap:24px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--accent)}.menu{display:none;background:none;color:var(--text);border:1px solid var(--line);padding:8px 12px;border-radius:10px}
+.hero{padding:92px 0 72px;display:grid;grid-template-columns:1.4fr .8fr;gap:48px;align-items:center}.eyebrow{color:var(--accent);font-size:13px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.04;letter-spacing:-2.8px;margin:16px 0}.hero h1 em{font-style:normal;color:var(--accent)}.lead{font-size:18px;color:var(--muted);max-width:650px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:12px;font-weight:750;font-size:14px;border:1px solid var(--line);transition:.2s}.btn.primary{background:var(--accent);color:#07151a;border-color:var(--accent)}.btn:hover{transform:translateY(-2px)}.hero-card{background:linear-gradient(145deg,rgba(140,168,255,.16),rgba(114,224,193,.07));border:1px solid var(--line);border-radius:25px;padding:28px;box-shadow:var(--shadow)}.monogram{width:76px;height:76px;border-radius:22px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#07151a;font-size:29px;font-weight:900;margin-bottom:22px}.hero-card h3{margin:0 0 5px;font-size:22px}.hero-card p{margin:0;color:var(--muted)}.statrow{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}.stat{background:rgba(5,10,22,.35);border:1px solid var(--line);border-radius:14px;padding:14px}.stat strong{display:block;color:var(--accent);font-size:20px}.stat small{color:var(--muted)}
+section{padding:66px 0}.section-head{margin-bottom:28px}.kicker{font-size:12px;color:var(--accent);font-weight:800;letter-spacing:2px;text-transform:uppercase}.section-head h2{font-size:clamp(28px,4vw,40px);letter-spacing:-1px;margin:7px 0}.section-head p{color:var(--muted);margin:0;max-width:680px}.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:20px}.panel{background:linear-gradient(145deg,rgba(23,34,58,.92),rgba(18,26,46,.92));border:1px solid var(--line);border-radius:20px;padding:25px;box-shadow:var(--shadow)}.panel p{color:var(--muted);margin:0}.info-list{display:grid;gap:13px}.info{display:flex;justify-content:space-between;gap:14px;border-bottom:1px solid var(--line);padding-bottom:10px;font-size:14px}.info:last-child{border:0;padding:0}.info span{color:var(--muted);text-align:right;overflow-wrap:anywhere}
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.skill{padding:19px;border-radius:16px;background:var(--panel);border:1px solid var(--line)}.skill b{display:block;margin-bottom:5px}.skill span{color:var(--muted);font-size:13px}
+.timeline{display:grid;grid-template-columns:1fr 1fr;gap:15px}.job{position:relative;padding:22px 22px 22px 25px;background:var(--panel);border:1px solid var(--line);border-radius:17px}.job:before{content:"";position:absolute;left:0;top:22px;bottom:22px;width:3px;background:var(--accent);border-radius:4px}.job h3{margin:0;font-size:18px}.job .org{color:var(--accent2);font-weight:650;font-size:14px}.job p{color:var(--muted);font-size:14px;margin:9px 0 0}
+.project{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}.project h3{margin:0 0 8px;font-size:22px}.project p{color:var(--muted);margin:0}.tagrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}.tag{font-size:12px;padding:6px 10px;border:1px solid var(--line);border-radius:99px;color:var(--muted)}.project-link{color:var(--accent);font-weight:750;white-space:nowrap}
+.edu{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.education{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}.education h3{font-size:16px;margin:0 0 7px}.education p{color:var(--muted);font-size:13px;margin:0}.year{display:inline-block;color:var(--accent);font-size:12px;font-weight:800;margin-top:13px}
+.contact{background:linear-gradient(120deg,rgba(114,224,193,.12),rgba(140,168,255,.12));border:1px solid var(--line);border-radius:24px;padding:30px;display:flex;align-items:center;justify-content:space-between;gap:24px}.contact h2{font-size:30px;margin:0 0 8px}.contact p{color:var(--muted);margin:0}.contact-actions{display:flex;gap:10px;flex-wrap:wrap}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:65px}.hero-card{max-width:520px}.about-grid{grid-template-columns:1fr}.skills{grid-template-columns:repeat(2,1fr)}.timeline{grid-template-columns:1fr}.edu{grid-template-columns:1fr}.project{grid-template-columns:1fr}.contact{align-items:flex-start;flex-direction:column}}
+@media(max-width:560px){.wrap{width:min(100% - 28px,1120px)}nav{height:64px}.menu{display:block}.navlinks{display:none;position:absolute;top:64px;left:0;right:0;background:#10182b;padding:18px 22px;flex-direction:column;gap:14px;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.hero h1{letter-spacing:-1.8px}.lead{font-size:16px}.skills{grid-template-columns:1fr 1fr}.panel{padding:20px}.contact{padding:23px}}
+</style>
 </head>
 <body>
-    <header>
-        <div class="header-content">
-            <h1>ComputeEase AI</h1>
-            <p>Interactive Visual & Voice Computer Learning Platform</p>
-        </div>
-        <button id="apiKeyBtn" class="btn-secondary">Set Gemini API Key</button>
-    </header>
-
-    <div id="apiModal" class="modal">
-        <div class="modal-content">
-            <h2>Configure Gemini API Key</h2>
-            <p>Enter your Google AI Studio API key. It is saved securely in your browser.</p>
-            <input type="password" id="apiKeyInput" placeholder="AIzaSy...">
-            <div class="modal-actions">
-                <button id="saveKeyBtn" class="btn-primary">Save Key</button>
-                <button id="closeModalBtn" class="btn-secondary">Cancel</button>
-            </div>
-        </div>
-    </div>
-
-    <main class="container">
-        <aside class="sidebar">
-            <h2>Basic Computer Modules</h2>
-            <ul id="topicList">
-                <li data-topic="Introduction to Computers: How Input, Process, and Output work with daily life examples">1. Introduction to Computers</li>
-                <li data-topic="Computer Hardware Components: Monitor, CPU Cabinet, Keyboard, Mouse, Printer, and Speakers">2. Hardware Components</li>
-                <li data-topic="Operating Systems: Windows Desktop, Start Menu, Taskbar, Icons, and basic navigation">3. Operating Systems & Desktop</li>
-                <li data-topic="Mouse and Keyboard Mastery: Left click, right click, double click, scroll, and essential keyboard keys">4. Mouse & Keyboard Mastery</li>
-                <li data-topic="File and Folder Management: How to create, rename, copy, move, and delete files and folders">5. File & Folder Management</li>
-                <li data-topic="MS Word Basics: How to open MS Word, type text, format fonts, and save a document">6. MS Word Basics</li>
-                <li data-topic="MS Excel Basics: Understanding rows, columns, cells, and simple sum formulas">7. MS Excel Basics</li>
-                <li data-topic="Internet and Web Browsing: Using Chrome, searching on Google, and understanding website links">8. Internet & Web Browsing</li>
-                <li data-topic="Email Communication: How to write, send, and reply to an email with attachments">9. Email Communication</li>
-                <li data-topic="Cyber Security & Online Safety: Strong passwords, avoiding OTP scams, and safe browsing">10. Cyber Security & Safety</li>
-            </ul>
-        </aside>
-
-        <section class="tutor-area">
-            <div class="tutor-header">
-                <h2 id="currentTopicTitle">Welcome to ComputeEase AI</h2>
-                <div class="controls-group">
-                    <select id="langSelect">
-                        <option value="bn-IN">Bengali (বাংলা)</option>
-                        <option value="en-IN">English (India)</option>
-                        <option value="hi-IN">Hindi (हिंदी)</option>
-                        <option value="te-IN">Telugu (తెలుగు)</option>
-                        <option value="ta-IN">Tamil (தமிழ்)</option>
-                        <option value="mr-IN">Marathi (मराठी)</option>
-                        <option value="gu-IN">Gujarati (ગુજરાતી)</option>
-                        <option value="kn-IN">Kannada (ಕನ್ನಡ)</option>
-                        <option value="ml-IN">Malayalam (മലയാളം)</option>
-                        <option value="pa-IN">Punjabi (ਪੰਜਾਬੀ)</option>
-                        <option value="or-IN">Odia (ଓଡ଼ିଆ)</option>
-                        <option value="as-IN">Assamese (অসমীয়া)</option>
-                    </select>
-                    <button id="speakBtn" class="btn-voice" disabled>🔊 Listen</button>
-                    <button id="stopSpeakBtn" class="btn-stop hidden">⏹ Stop</button>
-                </div>
-            </div>
-
-            <div id="aiOutput" class="output-box">
-                <p class="placeholder-text">Select any module from the left menu or ask any computer question below. The AI will explain step-by-step with visual diagrams and voice support!</p>
-            </div>
-
-            <div class="ask-box">
-                <input type="text" id="customQuestion" placeholder="Ask anything about computers (e.g., How to copy and paste?)...">
-                <button id="askBtn" class="btn-primary">Ask AI</button>
-            </div>
-        </section>
-    </main>
-    <script src="script.js"></script>
-</body>
-</html>
+<header><div class="wrap"><nav><a class="brand" href="#home">INDRANIL<span>.</span></a><button class="menu" id="menu" aria-label="Toggle navigation">Menu</button><div class="navlinks" id="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></div></nav></div></header>
+<main>
+<div class="wrap hero" id="home"><div><div class="eyebrow">Professional Portfolio</div><h1>Hi, I'm<br><em>Indranil Ruidas.</em></h1><p class="lead">A fast-learning and detail-oriented professional with experience across customer service, CCTV operations, insurance advisory, digital services and online marketing.</p><div class="actions"><a class="btn primary" href="#contact">Get in touch ↗</a><a class="btn" href="#experience">Explore my experience</a></div></div><aside class="hero-card"><div class="monogram">IR</div><h3>Indranil Ruidas</h3><p>Operations · Customer Support · Digital Services</p><div class="statrow"><div class="stat"><strong>30+ WPM</strong><small>Typing speed</small></div><div class="stat"><strong>95%+</strong><small>Query resolution*</small></div></div></aside></div>
+<section id="about"><div class="wrap"><div class="section-head"><div class="kicker">01 / About</div><h2>Professional Summary</h2><p>Focused on reliable service, accurate execution and smooth day-to-day operations.</p></div><div class="about-grid"><div class="panel"><p>Fast-learning and detail-oriented professional with strong operational skills in CCTV operations, insurance advisory, customer service and online marketing. Experienced in customer assistance, communication, task coordination and handling high-volume operations. Open to remote or on-site opportunities.</p></div><div class="panel info-list"><div class="info"><b>Location</b><span>Ajahapur, Purba Bardhaman, West Bengal</span></div><div class="info"><b>Languages</b><span>Bengali, Hindi, English</span></div><div class="info"><b>Availability</b><span>Remote or on-site</span></div></div></div></div></section>
+<section id="skills"><div class="wrap"><div class="section-head"><div class="kicker">02 / Capabilities</div><h2>Key Skills</h2><p>A blend of communication, technical and operational strengths.</p></div><div class="skills"><div class="skill"><b>Customer Support</b><span>CRM, survey tools, inbound/outbound calls, email and chat support.</span></div><div class="skill"><b>Data & Technology</b><span>Typing speed 30+ WPM, Microsoft Word and Excel.</span></div><div class="skill"><b>Marketing</b><span>Affiliate marketing, campaign coordination and client outreach.</span></div><div class="skill"><b>Operations</b><span>Time management, accuracy-focused execution and high-volume operations.</span></div></div></div></section>
+<section id="experience"><div class="wrap"><div class="section-head"><div class="kicker">03 / Career</div><h2>Work Experience</h2><p>Roles and organizations listed in my resume.</p></div><div class="timeline">
+<div class="job"><h3>CCTV Operator</h3><div class="org">Jus Jumpin · Kolkata</div></div>
+<div class="job"><h3>Digital Service Agent</h3><div class="org">Ezeepay Digital Services · Kolkata</div></div>
+<div class="job"><h3>Advisor</h3><div class="org">Bharti AXA Life Insurance · Kolkata</div></div>
+<div class="job"><h3>Call Center Agent</h3><div class="org">Bajaj Allianz Life Insurance &amp; Pacesetters Business Solutions · Kolkata</div></div>
+<div class="job"><h3>Marketing Assistant</h3><div class="org">National Insurance Company Ltd. · Bardhaman</div></div>
+<div class="job"><h3>Affiliate Marketer</h3><div class="org">Amazon · Bardhaman</div></div>
+</div></div></section>
+<section id="projects"><div class="wrap"><div class="section-head"><div class="kicker">04 / Selected Work</div><h2>Projects &amp; Portfolio</h2><p>A web project independently developed and designed.</p></div><div class="panel project"><div><h3>DocuCraft AI — Web Utility Platform</h3><p>Developed and designed a responsive client-side web utility platform using modern web technologies, with a focus on accessible everyday tools and productivity.</p><div class="tagrow"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Progressive Web App</span><span class="tag">Service Workers</span></div></div><a class="project-link" href="https://docucraftai.website/" target="_blank" rel="noopener">Visit website ↗</a></div></div></section>
+<section id="education"><div class="wrap"><div class="section-head"><div class="kicker">05 / Learning</div><h2>Education</h2><p>Academic and technical qualifications.</p></div><div class="edu"><div class="education"><h3>Certificate in Communication &amp; IT</h3><p>Anudip Foundation</p><span class="year">2023 – 2024 · 80%</span></div><div class="education"><h3>Diploma in Computer Science &amp; Technology</h3><p>Sylvan Polytechnic College</p><span class="year">2019 – 2021 · 80%</span></div><div class="education"><h3>ITI in Computer Science</h3><p>Satish Chandra ITI</p><span class="year">2017 – 2019 · 57.6%</span></div></div></div></section>
+<section id="contact"><div class="wrap"><div class="contact"><div><div class="kicker">06 / Contact</div><h2>Let's connect.</h2><p>For professional opportunities and collaboration, feel free to reach out.</p></div><div class="contact-actions"><a class="btn primary" href="mailto:rd060149@gmail.com">Email me ↗</a><a class="btn" href="tel:+916297665488">Call me ↗</a></div></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Indranil Ruidas. All rights reserved.</span><span>Designed as a professional portfolio.</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();const menu=document.getElementById('menu'),links=document.getElementById('navlinks');menu.addEventListener('click',()=>links.classList.toggle('open'));links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));</script>
+</body></html>
